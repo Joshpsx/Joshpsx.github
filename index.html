@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunicación Asertiva - Guía Completa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <div class="mb-8">
+                <svg class="mx-auto w-24 h-24 mb-6" viewBox="0 0 100 100" fill="none">
+                    <circle cx="50" cy="50" r="45" fill="#ffffff" opacity="0.2"/>
+                    <path d="M30 40 Q50 20 70 40 Q50 60 30 40" fill="#ffffff"/>
+                    <circle cx="40" cy="45" r="3" fill="#3b82f6"/>
+                    <circle cx="60" cy="45" r="3" fill="#3b82f6"/>
+                    <path d="M35 55 Q50 65 65 55" stroke="#3b82f6" stroke-width="2" fill="none"/>
+                </svg>
+            </div>
+            <h1 class="text-5xl font-bold mb-4 fade-in">Comunicación Asertiva</h1>
+            <p class="text-xl opacity-90 max-w-2xl mx-auto fade-in">Aprende a expresarte con confianza, respeto y claridad en todas tus interacciones</p>
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-center space-x-8 py-4">
+                <a href="#definicion" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">Definición</a>
+                <a href="#caracteristicas" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">Características</a>
+                <a href="#tecnicas" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">Técnicas</a>
+                <a href="#ejemplos" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">Ejemplos</a>
+                <a href="#beneficios" class="text-gray-700 hover:text-blue-600 font-medium transition-colors">Beneficios</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Definición -->
+    <section id="definicion" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">¿Qué es la Comunicación Asertiva?</h2>
+                    <div class="w-24 h-1 bg-blue-600 mx-auto mb-8"></div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <svg class="w-full h-64" viewBox="0 0 300 200" fill="none">
+                            <rect width="300" height="200" fill="#f8fafc"/>
+                            <circle cx="150" cy="100" r="80" fill="#e0e7ff"/>
+                            <circle cx="150" cy="100" r="60" fill="#c7d2fe"/>
+                            <circle cx="150" cy="100" r="40" fill="#a5b4fc"/>
+                            <circle cx="150" cy="100" r="20" fill="#3b82f6"/>
+                            <text x="150" y="105" text-anchor="middle" fill="white" font-size="12" font-weight="bold">ASERTIVO</text>
+                            <text x="80" y="50" text-anchor="middle" fill="#6b7280" font-size="10">Pasivo</text>
+                            <text x="220" y="50" text-anchor="middle" fill="#6b7280" font-size="10">Agresivo</text>
+                            <path d="M80 60 L130 90" stroke="#6b7280" stroke-width="2" marker-end="url(#arrowhead)"/>
+                            <path d="M220 60 L170 90" stroke="#6b7280" stroke-width="2" marker-end="url(#arrowhead)"/>
+                            <defs>
+                                <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                                    <polygon points="0 0, 10 3.5, 0 7" fill="#6b7280"/>
+                                </marker>
+                            </defs>
+                        </svg>
+                    </div>
+                    
+                    <div>
+                        <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                            La comunicación asertiva es la habilidad de expresar nuestros pensamientos, sentimientos y necesidades de manera directa, honesta y respetuosa, sin agredir ni someterse a los demás.
+                        </p>
+                        <div class="bg-blue-50 p-6 rounded-lg">
+                            <h3 class="font-semibold text-blue-800 mb-3">Características clave:</h3>
+                            <ul class="space-y-2 text-blue-700">
+                                <li class="flex items-center"><span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>Respeto mutuo</li>
+                                <li class="flex items-center"><span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>Comunicación clara</li>
+                                <li class="flex items-center"><span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>Confianza en uno mismo</li>
+                                <li class="flex items-center"><span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>Equilibrio emocional</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características -->
+    <section id="caracteristicas" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Características de una Persona Asertiva</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-8"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Característica 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="text-center mb-6">
+                        <svg class="w-16 h-16 mx-auto mb-4" viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="30" fill="#e0e7ff"/>
+                            <path d="M20 32 L28 40 L44 24" stroke="#3b82f6" stroke-width="3" fill="none"/>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-gray-800">Autoconfianza</h3>
+                    </div>
+                    <p class="text-gray-600 text-center">Cree en sus propias capacidades y tiene una autoestima saludable</p>
+                </div>
+
+                <!-- Característica 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="text-center mb-6">
+                        <svg class="w-16 h-16 mx-auto mb-4" viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="30" fill="#fef3c7"/>
+                            <circle cx="24" cy="26" r="3" fill="#f59e0b"/>
+                            <circle cx="40" cy="26" r="3" fill="#f59e0b"/>
+                            <path d="M22 40 Q32 48 42 40" stroke="#f59e0b" stroke-width="2" fill="none"/>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-gray-800">Empatía</h3>
+                    </div>
+                    <p class="text-gray-600 text-center">Comprende y respeta los sentimientos y puntos de vista de otros</p>
+                </div>
+
+                <!-- Característica 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="text-center mb-6">
+                        <svg class="w-16 h-16 mx-auto mb-4" viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="30" fill="#dcfce7"/>
+                            <path d="M20 32 L32 20 L44 32 L32 44 Z" fill="#22c55e"/>
+                            <circle cx="32" cy="32" r="8" fill="white"/>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-gray-800">Equilibrio</h3>
+                    </div>
+                    <p class="text-gray-600 text-center">Mantiene un balance entre sus necesidades y las de los demás</p>
+                </div>
+
+                <!-- Característica 4 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="text-center mb-6">
+                        <svg class="w-16 h-16 mx-auto mb-4" viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="30" fill="#fce7f3"/>
+                            <rect x="22" y="28" width="20" height="8" rx="4" fill="#ec4899"/>
+                            <circle cx="18" cy="32" r="4" fill="#ec4899"/>
+                            <circle cx="46" cy="32" r="4" fill="#ec4899"/>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-gray-800">Comunicación Clara</h3>
+                    </div>
+                    <p class="text-gray-600 text-center">Expresa sus ideas de forma directa y comprensible</p>
+                </div>
+
+                <!-- Característica 5 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="text-center mb-6">
+                        <svg class="w-16 h-16 mx-auto mb-4" viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="30" fill="#e0f2fe"/>
+                            <path d="M32 16 L40 28 L32 24 L24 28 Z" fill="#0ea5e9"/>
+                            <rect x="28" y="24" width="8" height="24" fill="#0ea5e9"/>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-gray-800">Responsabilidad</h3>
+                    </div>
+                    <p class="text-gray-600 text-center">Asume las consecuencias de sus actos y decisiones</p>
+                </div>
+
+                <!-- Característica 6 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="text-center mb-6">
+                        <svg class="w-16 h-16 mx-auto mb-4" viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="30" fill="#f3e8ff"/>
+                            <path d="M20 20 L44 20 L44 44 L20 44 Z" fill="none" stroke="#3b82f6" stroke-width="2"/>
+                            <path d="M24 28 L40 28" stroke="#3b82f6" stroke-width="2"/>
+                            <path d="M24 32 L40 32" stroke="#3b82f6" stroke-width="2"/>
+                            <path d="M24 36 L36 36" stroke="#3b82f6" stroke-width="2"/>
+                        </svg>
+                        <h3 class="text-xl font-semibold text-gray-800">Flexibilidad</h3>
+                    </div>
+                    <p class="text-gray-600 text-center">Se adapta a diferentes situaciones manteniendo sus principios</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Técnicas -->
+    <section id="tecnicas" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Técnicas de Comunicación Asertiva</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-8"></div>
+            </div>
+            
+            <div class="max-w-6xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <!-- Técnica 1 -->
+                    <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-xl">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0">
+                                <svg class="w-12 h-12" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="22" fill="#3b82f6"/>
+                                    <text x="24" y="28" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800 mb-3">Técnica del Disco Rayado</h3>
+                                <p class="text-gray-600 mb-4">Repetir el mismo mensaje de forma calmada y persistente hasta ser escuchado.</p>
+                                <div class="bg-white p-4 rounded-lg">
+                                    <p class="text-sm text-gray-700 italic">"Entiendo tu punto de vista, pero necesito que respetes mi decisión."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Técnica 2 -->
+                    <div class="bg-gradient-to-br from-green-50 to-teal-50 p-8 rounded-xl">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0">
+                                <svg class="w-12 h-12" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="22" fill="#10b981"/>
+                                    <text x="24" y="28" text-anchor="middle" fill="white" font-size="16" font-weight="bold">2</text>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800 mb-3">Banco de Niebla</h3>
+                                <p class="text-gray-600 mb-4">Aceptar parcialmente las críticas sin ceder en lo fundamental.</p>
+                                <div class="bg-white p-4 rounded-lg">
+                                    <p class="text-sm text-gray-700 italic">"Es posible que tengas razón en parte, sin embargo..."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Técnica 3 -->
+                    <div class="bg-gradient-to-br from-yellow-50 to-orange-50 p-8 rounded-xl">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0">
+                                <svg class="w-12 h-12" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="22" fill="#f59e0b"/>
+                                    <text x="24" y="28" text-anchor="middle" fill="white" font-size="16" font-weight="bold">3</text>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800 mb-3">Mensajes "Yo"</h3>
+                                <p class="text-gray-600 mb-4">Expresar sentimientos y necesidades desde la propia perspectiva.</p>
+                                <div class="bg-white p-4 rounded-lg">
+                                    <p class="text-sm text-gray-700 italic">"Yo me siento... cuando... porque necesito..."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Técnica 4 -->
+                    <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-xl">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0">
+                                <svg class="w-12 h-12" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="22" fill="#3b82f6"/>
+                                    <text x="24" y="28" text-anchor="middle" fill="white" font-size="16" font-weight="bold">4</text>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-gray-800 mb-3">Escucha Activa</h3>
+                                <p class="text-gray-600 mb-4">Prestar atención completa y demostrar comprensión genuina.</p>
+                                <div class="bg-white p-4 rounded-lg">
+                                    <p class="text-sm text-gray-700 italic">"Si entiendo bien, lo que me dices es..."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ejemplos -->
+    <section id="ejemplos" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Ejemplos Prácticos</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-8"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="space-y-8">
+                    <!-- Ejemplo 1 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <div class="bg-red-500 text-white p-4">
+                            <h3 class="text-xl font-semibold flex items-center">
+                                <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10 2L3 7v11a2 2 0 002 2h10a2 2 0 002-2V7l-7-5z"/>
+                                </svg>
+                                En el Trabajo
+                            </h3>
+                        </div>
+                        <div class="p-6">
+                            <div class="grid md:grid-cols-3 gap-6">
+                                <div class="text-center">
+                                    <div class="bg-red-100 p-4 rounded-lg mb-3">
+                                        <h4 class="font-semibold text-red-800">❌ Pasivo</h4>
+                                        <p class="text-sm text-red-600 mt-2">"Está bien, haré el trabajo extra aunque ya tengo mucho que hacer..."</p>
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="bg-green-100 p-4 rounded-lg mb-3">
+                                        <h4 class="font-semibold text-green-800">✅ Asertivo</h4>
+                                        <p class="text-sm text-green-600 mt-2">"Entiendo la urgencia, pero mi agenda está completa. ¿Podemos revisar las prioridades?"</p>
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="bg-orange-100 p-4 rounded-lg mb-3">
+                                        <h4 class="font-semibold text-orange-800">❌ Agresivo</h4>
+                                        <p class="text-sm text-orange-600 mt-2">"¡No puedo hacer más trabajo! ¡Siempre me cargan con todo!"</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ejemplo 2 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <div class="bg-blue-500 text-white p-4">
+                            <h3 class="text-xl font-semibold flex items-center">
+                                <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                En Relaciones Personales
+                            </h3>
+                        </div>
+                        <div class="p-6">
+                            <div class="grid md:grid-cols-3 gap-6">
+                                <div class="text-center">
+                                    <div class="bg-red-100 p-4 rounded-lg mb-3">
+                                        <h4 class="font-semibold text-red-800">❌ Pasivo</h4>
+                                        <p class="text-sm text-red-600 mt-2">"No importa, vamos donde tú quieras..." (aunque prefiera otro lugar)</p>
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="bg-green-100 p-4 rounded-lg mb-3">
+                                        <h4 class="font-semibold text-green-800">✅ Asertivo</h4>
+                                        <p class="text-sm text-green-600 mt-2">"Me gustaría ir al cine, pero si prefieres el parque, podemos negociar."</p>
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="bg-orange-100 p-4 rounded-lg mb-3">
+                                        <h4 class="font-semibold text-orange-800">❌ Agresivo</h4>
+                                        <p class="text-sm text-orange-600 mt-2">"¡Siempre hacemos lo que tú quieres! Esta vez vamos donde yo diga."</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section id="beneficios" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Beneficios de la Comunicación Asertiva</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-8"></div>
+            </div>
+            
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Beneficio 1 -->
+                    <div class="text-center group">
+                        <div class="bg-gradient-to-br from-blue-100 to-blue-200 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                            <svg class="w-10 h-10 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Mejores Relaciones</h3>
+                        <p class="text-gray-600 text-sm">Vínculos más sanos y duraderos basados en el respeto mutuo</p>
+                    </div>
+
+                    <!-- Beneficio 2 -->
+                    <div class="text-center group">
+                        <div class="bg-gradient-to-br from-green-100 to-green-200 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                            <svg class="w-10 h-10 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Mayor Autoestima</h3>
+                        <p class="text-gray-600 text-sm">Confianza en uno mismo y valoración personal positiva</p>
+                    </div>
+
+                    <!-- Beneficio 3 -->
+                    <div class="text-center group">
+                        <div class="bg-gradient-to-br from-blue-100 to-blue-200 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                            <svg class="w-10 h-10 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Liderazgo Efectivo</h3>
+                        <p class="text-gray-600 text-sm">Capacidad de influir y guiar a otros de manera positiva</p>
+                    </div>
+
+                    <!-- Beneficio 4 -->
+                    <div class="text-center group">
+                        <div class="bg-gradient-to-br from-yellow-100 to-yellow-200 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                            <svg class="w-10 h-10 text-yellow-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Menos Estrés</h3>
+                        <p class="text-gray-600 text-sm">Reducción de conflictos y tensiones innecesarias</p>
+                    </div>
+                </div>
+
+                <!-- Estadísticas -->
+                <div class="mt-16 bg-gradient-to-r from-blue-600 to-blue-800 rounded-2xl p-8 text-white">
+                    <div class="grid md:grid-cols-3 gap-8 text-center">
+                        <div>
+                            <div class="text-4xl font-bold mb-2">85%</div>
+                            <p class="text-blue-100">de los conflictos se resuelven mejor con comunicación asertiva</p>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold mb-2">70%</div>
+                            <p class="text-blue-100">mejora en la satisfacción laboral</p>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold mb-2">90%</div>
+                            <p class="text-blue-100">de las personas reportan mejor autoestima</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 gradient-bg text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6">¡Comienza a Practicar Hoy!</h2>
+            <p class="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
+                La comunicación asertiva es una habilidad que se desarrolla con la práctica. Cada conversación es una oportunidad para mejorar.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                    Descargar Guía PDF
+                </button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                    Ver Más Recursos
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Comunicación Asertiva</h3>
+                    <p class="text-gray-400">Desarrolla tus habilidades de comunicación para una vida más plena y relaciones más saludables.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Recursos</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Guías Prácticas</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Ejercicios</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Videos</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Contacto</h3>
+                    <p class="text-gray-400 mb-2">¿Tienes preguntas?</p>
+                    <p class="text-gray-400">info@comunicacionasertiva.com</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Comunicación Asertiva. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling para la navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animación de aparición al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observar elementos para animación
+        document.querySelectorAll('.card-hover, .group').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Funcionalidad de los botones
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Efecto visual de click
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = 'scale(1)';
+                }, 150);
+                
+                // Mostrar mensaje según el botón
+                const buttonText = this.textContent.trim();
+                let message = '';
+                
+                if (buttonText.includes('PDF')) {
+                    message = '📄 ¡Guía PDF lista para descargar! (Funcionalidad demo)';
+                } else if (buttonText.includes('Recursos')) {
+                    message = '📚 ¡Explorando más recursos de comunicación asertiva! (Funcionalidad demo)';
+                }
+                
+                if (message) {
+                    // Crear notificación
+                    const notification = document.createElement('div');
+                    notification.className = 'fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50 transform translate-x-full transition-transform duration-300';
+                    notification.textContent = message;
+                    document.body.appendChild(notification);
+                    
+                    // Mostrar notificación
+                    setTimeout(() => {
+                        notification.style.transform = 'translateX(0)';
+                    }, 100);
+                    
+                    // Ocultar notificación
+                    setTimeout(() => {
+                        notification.style.transform = 'translateX(full)';
+                        setTimeout(() => {
+                            document.body.removeChild(notification);
+                        }, 300);
+                    }, 3000);
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98ed00a694305e48',t:'MTc2MDUwNzA0NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+
+
+
+
+
+
+
